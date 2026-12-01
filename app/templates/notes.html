@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}Notes | Green Sphere Gardens{% endblock %}
+{% block content %}
+<section class="section section-wrap notes-page">
+  <p class="eyebrow">Private workspace demo</p>
+  <h1>Notes</h1>
+  <form method="post" action="{{ url_for('main.add_note') }}">
+    <label for="note-title">Title</label>
+    <input id="note-title" name="title" placeholder="Title" required>
+    <label for="note-body">Note</label>
+    <textarea id="note-body" name="body" placeholder="Write something..." rows="3"></textarea>
+    <button class="button button-primary" type="submit">Add note</button>
+  </form>
+  {% for note in notes %}
+  <article class="note-entry">
+    <h2>{{ note.title }}</h2>
+    <p>{{ note.body }}</p>
+    <form method="post" action="{{ url_for('main.delete_note', note_id=note.id) }}">
+      <button class="button button-danger" type="submit">Delete</button>
+    </form>
+  </article>
+  {% else %}
+  <p class="empty">No notes yet.</p>
+  {% endfor %}
+</section>
+{% endblock %}
