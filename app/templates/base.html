@@ -5,6 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#173d2b">
   <meta name="description" content="Green Sphere Gardens Organization empowers schools and communities through fruit tree planting, sustainable agriculture and environmental education in Kenya.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Green Sphere Gardens">
+  <meta property="og:title" content="Green Sphere Gardens Organization">
+  <meta property="og:description" content="Growing greener schools and communities through sustainable gardens, tree planting and environmental education.">
+  <meta property="og:image" content="{{ request.url_root.rstrip('/') }}{{ url_for('static', filename='images/green-sphere-logo.jpg') }}">
+  <meta name="twitter:card" content="summary_large_image">
   <title>{% block title %}Green Sphere Gardens{% endblock %}</title>
   <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
   <script>document.documentElement.classList.add("js");</script>
@@ -16,10 +22,7 @@
     <div class="header-inner">
       <a class="brand" href="{{ url_for('main.index') }}#home" aria-label="Green Sphere Gardens home">
         <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 48 48" role="img">
-            <path d="M37.7 8.5C23.8 8.2 12.2 13.4 10 24.7c-1.2 6.2 2.8 11.6 8.8 11.6 12.4 0 19.5-13.2 18.9-27.8Z"></path>
-            <path d="M9.6 39.5c4.3-9.4 11.5-16.2 21.7-21.1"></path>
-          </svg>
+          <img src="{{ url_for('static', filename='images/green-sphere-logo.jpg') }}" alt="">
         </span>
         <span class="brand-copy">
           <strong>Green Sphere</strong>
@@ -35,6 +38,7 @@
         <a href="{{ url_for('main.index') }}#about">About</a>
         <a href="{{ url_for('main.index') }}#programs">Programs</a>
         <a href="{{ url_for('main.index') }}#impact">Impact</a>
+        <a href="{{ url_for('main.index') }}#gallery">Gallery</a>
         <a href="{{ url_for('main.index') }}#get-involved">Get involved</a>
         <a href="{{ url_for('main.index') }}#news">News</a>
         <a href="{{ url_for('main.index') }}#resources">Reports</a>
@@ -50,10 +54,7 @@
       <div class="footer-brand">
         <a class="brand brand-light" href="{{ url_for('main.index') }}#home">
           <span class="brand-mark" aria-hidden="true">
-            <svg viewBox="0 0 48 48">
-              <path d="M37.7 8.5C23.8 8.2 12.2 13.4 10 24.7c-1.2 6.2 2.8 11.6 8.8 11.6 12.4 0 19.5-13.2 18.9-27.8Z"></path>
-              <path d="M9.6 39.5c4.3-9.4 11.5-16.2 21.7-21.1"></path>
-            </svg>
+            <img src="{{ url_for('static', filename='images/green-sphere-logo.jpg') }}" alt="">
           </span>
           <span class="brand-copy">
             <strong>Green Sphere</strong>

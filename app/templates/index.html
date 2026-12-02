@@ -8,6 +8,7 @@
     <p class="hero-intro">We help schools and communities grow food, care for the environment and build practical skills for a climate-resilient future.</p>
     <div class="hero-actions">
       <a class="button button-primary" href="#get-involved">Grow with us <span aria-hidden="true">↗</span></a>
+      <a class="button button-secondary" href="#gallery">Gallery <span aria-hidden="true">↓</span></a>
       <a class="text-link" href="#our-work">Explore our work <span aria-hidden="true">↓</span></a>
     </div>
     <div class="hero-proof">
@@ -18,26 +19,54 @@
   </div>
   <div class="hero-visual" data-carousel role="region" aria-roledescription="carousel" aria-label="Green Sphere Gardens photo slideshow">
     <div class="hero-slides">
-      <figure class="hero-slide" data-carousel-slide role="group" aria-roledescription="slide" aria-label="1 of 3">
-        <img src="{{ url_for('static', filename='images/mango-harvest.jpg') }}" alt="Mangoes growing among the leaves of a fruit tree" fetchpriority="high">
-        <figcaption class="slide-caption"><span>School fruit orchards</span><strong>Fresh fruit. Shade. Hands-on learning.</strong></figcaption>
+      <figure class="hero-slide slide-logo" data-carousel-slide role="group" aria-roledescription="slide" aria-label="1 of 11">
+        <figcaption class="slide-caption"><span>Green Sphere Gardens</span><strong>Organization logo</strong></figcaption>
+        <img src="{{ url_for('static', filename='images/green-sphere-logo.jpg') }}" alt="Green Sphere Gardens logo" fetchpriority="high">
       </figure>
-      <figure class="hero-slide" data-carousel-slide role="group" aria-roledescription="slide" aria-label="2 of 3" hidden>
+      <figure class="hero-slide" data-carousel-slide role="group" aria-roledescription="slide" aria-label="2 of 11" hidden>
+        <figcaption class="slide-caption"><span>Fruit harvest</span><strong>Mangoes growing at Green Sphere Gardens.</strong></figcaption>
+        <img src="{{ url_for('static', filename='images/mango-harvest.jpg') }}" alt="Mangoes growing among the leaves of a fruit tree" loading="lazy">
+      </figure>
+      <figure class="hero-slide" data-carousel-slide role="group" aria-roledescription="slide" aria-label="3 of 11" hidden>
+        <figcaption class="slide-caption"><span>Tree propagation</span><strong>Fruit-tree seedlings ready to grow.</strong></figcaption>
         <img src="{{ url_for('static', filename='images/fruit-tree-seedlings.jpg') }}" alt="Young fruit-tree seedlings growing in nursery bags" loading="lazy">
-        <figcaption class="slide-caption"><span>Tree propagation</span><strong>Every tree begins with care.</strong></figcaption>
       </figure>
-      <figure class="hero-slide" data-carousel-slide role="group" aria-roledescription="slide" aria-label="3 of 3" hidden>
+      <figure class="hero-slide" data-carousel-slide role="group" aria-roledescription="slide" aria-label="4 of 11" hidden>
+        <figcaption class="slide-caption"><span>Preparing the land</span><strong>Garden beds prepared for planting.</strong></figcaption>
         <img src="{{ url_for('static', filename='images/garden-bed-preparation.jpg') }}" alt="Soil prepared for planting in a new garden bed" loading="lazy">
-        <figcaption class="slide-caption"><span>Growing together</span><strong>Making space for a greener tomorrow.</strong></figcaption>
+      </figure>
+      <figure class="hero-slide" data-carousel-slide role="group" aria-roledescription="slide" aria-label="5 of 11" hidden>
+        <figcaption class="slide-caption"><span>Training & learning</span><strong>Green Sphere members in a training workshop.</strong></figcaption>
+        <img src="{{ url_for('static', filename='images/gallery-training.jpg') }}" alt="Green Sphere members taking part in a practical training workshop" loading="lazy">
+      </figure>
+      <figure class="hero-slide" data-carousel-slide role="group" aria-roledescription="slide" aria-label="6 of 11" hidden>
+        <figcaption class="slide-caption"><span>Site development</span><strong>Green Sphere Gardens gate installation.</strong></figcaption>
+        <img src="{{ url_for('static', filename='images/gallery-earthworms.jpg') }}" alt="A worker installing the gate at the Green Sphere Gardens site" loading="lazy">
+      </figure>
+      <figure class="hero-slide" data-carousel-slide role="group" aria-roledescription="slide" aria-label="7 of 11" hidden>
+        <figcaption class="slide-caption"><span>Harvesting kales</span><strong>Kales from the Green Sphere Gardens site.</strong></figcaption>
+        <img src="{{ url_for('static', filename='images/gallery-kales.jpg') }}" alt="A person carrying freshly harvested kales at a garden" loading="lazy">
+      </figure>
+      <figure class="hero-slide" data-carousel-slide role="group" aria-roledescription="slide" aria-label="8 of 11" hidden>
+        <figcaption class="slide-caption"><span>Permaculture</span><strong>Permaculture beds for bulb onions.</strong></figcaption>
+        <img src="{{ url_for('static', filename='images/gallery-permaculture.jpg') }}" alt="Prepared permaculture beds for growing bulb onions" loading="lazy">
+      </figure>
+      <figure class="hero-slide" data-carousel-slide role="group" aria-roledescription="slide" aria-label="9 of 11" hidden>
+        <figcaption class="slide-caption"><span>Growing together</span><strong>Green Sphere Gardens at the farm site.</strong></figcaption>
+        <img src="{{ url_for('static', filename='images/gallery-meeting.jpg') }}" alt="A Green Sphere Gardens member in a growing field" loading="lazy">
+      </figure>
+      <figure class="hero-slide" data-carousel-slide role="group" aria-roledescription="slide" aria-label="10 of 11" hidden>
+        <figcaption class="slide-caption"><span>Onion nursery</span><strong>Green Sphere Gardens onion nursery bed.</strong></figcaption>
+        <img src="{{ url_for('static', filename='images/gallery-onion-nursery.jpg') }}" alt="Young onion seedlings growing in a nursery bed" loading="lazy">
+      </figure>
+      <figure class="hero-slide" data-carousel-slide role="group" aria-roledescription="slide" aria-label="11 of 11" hidden>
+        <figcaption class="slide-caption"><span>Bulb onion production</span><strong>Gobit F1 bulb onions being planted at the site.</strong></figcaption>
+        <img src="{{ url_for('static', filename='images/gallery-gobit-f1.jpg') }}" alt="Gobit F1 bulb onions being planted at the Green Sphere Gardens site" loading="lazy">
       </figure>
     </div>
     <div class="carousel-controls" aria-label="Slideshow controls">
       <button class="carousel-button" type="button" data-carousel-prev aria-label="Previous slide">‹</button>
-      <div class="carousel-dots" role="group" aria-label="Choose a slide">
-        <button class="carousel-dot is-active" type="button" data-carousel-go="0" aria-label="Show slide 1: School fruit orchards" aria-current="true"></button>
-        <button class="carousel-dot" type="button" data-carousel-go="1" aria-label="Show slide 2: Tree propagation"></button>
-        <button class="carousel-dot" type="button" data-carousel-go="2" aria-label="Show slide 3: Growing together"></button>
-      </div>
+      <span class="carousel-status" data-carousel-status aria-live="polite">Slide 1 of 11</span>
       <button class="carousel-button carousel-pause" type="button" data-carousel-toggle aria-label="Pause slideshow">Ⅱ</button>
       <button class="carousel-button" type="button" data-carousel-next aria-label="Next slide">›</button>
     </div>
@@ -80,13 +109,28 @@
   <article class="statement-card statement-mission">
     <span class="statement-number">01 / MISSION</span>
     <h2>Empowering people to grow well.</h2>
-    <p>We empower schools and communities through environmental education, regenerative gardening, sustainable agriculture, quality planting materials and conservation initiatives that support food security and climate resilience.</p>
+    <p>To empower communities, schools and families through regenerative agriculture, environmental conservation, practical education and sustainable livelihoods while restoring soil, protecting water and biodiversity, improving food security and creating opportunities for economic empowerment.</p>
   </article>
   <article class="statement-card statement-vision">
     <span class="statement-number">02 / VISION</span>
     <h2>Communities in harmony with nature.</h2>
-    <p>We envision food-secure, climate-resilient communities where sustainable agriculture and environmental care help create healthier livelihoods and a healthier planet.</p>
+    <p>To build thriving, self-reliant and environmentally resilient communities where regenerative agriculture, sustainable food systems and environmental stewardship create lasting prosperity for present and future generations.</p>
   </article>
+</section>
+
+<section class="section objectives-section" aria-labelledby="objectives-heading">
+  <div class="section-wrap">
+    <div class="section-heading">
+      <p class="eyebrow">Core objectives</p>
+      <h2 id="objectives-heading">Action across four priorities.</h2>
+    </div>
+    <div class="objectives-grid">
+      <article><span>01</span><h3>Regenerative agriculture</h3><p>Promote climate-smart practices that improve soil health, increase food production, conserve natural resources and strengthen community resilience.</p></article>
+      <article><span>02</span><h3>Food security & nutrition</h3><p>Support diversified farming systems and practical ways for households and communities to grow nutritious food locally.</p></article>
+      <article><span>03</span><h3>Environmental restoration</h3><p>Advance tree planting, biodiversity conservation, soil and water restoration, sustainable land management and renewable-energy practices.</p></article>
+      <article><span>04</span><h3>Practical education</h3><p>Equip students, teachers, youth, families and communities with skills for sustainable livelihoods, entrepreneurship and community development.</p></article>
+    </div>
+  </div>
 </section>
 
 <section class="values-strip" aria-label="Our core values">
@@ -202,16 +246,42 @@
     <div class="story-copy">
       <p class="eyebrow">Our story</p>
       <h2 id="story-heading">It started with a seed.</h2>
-      <p>Green Sphere Gardens began as a small effort to address food insecurity and environmental degradation. The founders collected seeds and cuttings from local fruit trees, raised seedlings with organic compost and natural pest care, and shared planting knowledge with farmers, schools and households.</p>
-      <p>As the work grew, tree propagation and grafting became part of a broader community movement—one that connects food, learning and care for the environment.</p>
+      <p>Founded in 2022 by Fredrick Angaga Onyango, Green Sphere Gardens is a community-based initiative for regenerative agriculture, environmental conservation, food security and community empowerment.</p>
+      <p>The organization began with a belief that environmental restoration and community development can work hand in hand. Its school-based learning and practical activities help people discover sustainable ways to grow food, restore nature and build resilient livelihoods.</p>
+      <p>Today, plans and activities include a living demonstration and community agricultural centre in Rangwe Sub-County, Gem West, Kawanga Village, near Oluso Primary School, Homa Bay County.</p>
       <div class="founder-card">
         <span class="founder-initials" aria-hidden="true">FO</span>
         <div class="founder-details">
-          <strong>Fredrick Onyango</strong>
+          <strong>Fredrick Angaga Onyango</strong>
           <span>Founder & Director, Green Sphere Gardens Organization</span>
-          <small>Mass Communication graduate · Community development advocate · Public participation professional</small>
+          <small>Bachelor of Arts in Mass Communication and Journalism · Community leader · Environmental advocate · Public participation professional</small>
         </div>
       </div>
+    </div>
+  </div>
+</section>
+
+<section class="team-section" aria-labelledby="team-heading">
+  <div class="section-wrap">
+    <div class="section-topline">
+      <div class="section-heading">
+        <p class="eyebrow">Meet our team</p>
+        <h2 id="team-heading">Leadership growing<br><em>shared impact.</em></h2>
+      </div>
+      <p class="section-aside">A community-led team coordinating leadership, partnerships, training, communications and administration.</p>
+    </div>
+    <div class="team-grid" role="list">
+      <article role="listitem"><span>FO</span><h3>Fredrick Onyango</h3><p>Founder & Director</p></article>
+      <article role="listitem"><span>JM</span><h3>Joyce Magoma</h3><p>Chairperson</p></article>
+      <article role="listitem"><span>KO</span><h3>Kennedy Odongo</h3><p>Coordinator</p></article>
+      <article role="listitem"><span>SA</span><h3>Sharlet Awuor</h3><p>ICT</p></article>
+      <article role="listitem"><span>MO</span><h3>Mullen Oduor</h3><p>Vice Chairperson</p></article>
+      <article role="listitem"><span>MK</span><h3>Michelle Kirwa</h3><p>Treasurer</p></article>
+      <article role="listitem"><span>OM</span><h3>Odhiambo Michael</h3><p>Assistant Secretary</p></article>
+      <article role="listitem"><span>GC</span><h3>Gloria Chepkoech</h3><p>Member</p></article>
+      <article role="listitem"><span>MM</span><h3>Master Marube</h3><p>Assistant Coordinator</p></article>
+      <article role="listitem"><span>BE</span><h3>Brian Evans</h3><p>Member</p></article>
+      <article role="listitem"><span>CK</span><h3>Charity Kiambuthi</h3><p>CEO</p></article>
     </div>
   </div>
 </section>
@@ -248,33 +318,100 @@
   </div>
 </section>
 
+<section class="gallery-section" id="gallery" aria-labelledby="gallery-heading">
+  <div class="section-wrap">
+    <div class="section-topline">
+      <div class="section-heading">
+        <p class="eyebrow">Photos & stories</p>
+        <h2 id="gallery-heading">Green Sphere <em>Gallery.</em></h2>
+      </div>
+      <p class="section-aside">Browse the organization logo and every project photo. Captions are shown above each image.</p>
+    </div>
+    <div class="gallery-grid">
+      <figure class="gallery-card gallery-card-logo">
+        <figcaption>Green Sphere Gardens Organization logo</figcaption>
+        <img src="{{ url_for('static', filename='images/green-sphere-logo.jpg') }}" alt="Green Sphere Gardens logo" loading="lazy">
+      </figure>
+      <figure class="gallery-card">
+        <figcaption>Mangoes growing at Green Sphere Gardens.</figcaption>
+        <img src="{{ url_for('static', filename='images/mango-harvest.jpg') }}" alt="Mangoes growing among the leaves of a fruit tree" loading="lazy">
+      </figure>
+      <figure class="gallery-card">
+        <figcaption>Fruit-tree seedlings ready to grow.</figcaption>
+        <img src="{{ url_for('static', filename='images/fruit-tree-seedlings.jpg') }}" alt="Young fruit-tree seedlings growing in nursery bags" loading="lazy">
+      </figure>
+      <figure class="gallery-card">
+        <figcaption>Garden beds prepared for planting.</figcaption>
+        <img src="{{ url_for('static', filename='images/garden-bed-preparation.jpg') }}" alt="Soil prepared for planting in a new garden bed" loading="lazy">
+      </figure>
+      <figure class="gallery-card">
+        <figcaption>Green Sphere members in a training workshop.</figcaption>
+        <img src="{{ url_for('static', filename='images/gallery-training.jpg') }}" alt="Green Sphere members taking part in a practical training workshop" loading="lazy">
+      </figure>
+      <figure class="gallery-card">
+        <figcaption>Green Sphere Gardens gate installation.</figcaption>
+        <img src="{{ url_for('static', filename='images/gallery-earthworms.jpg') }}" alt="A worker installing the gate at the Green Sphere Gardens site" loading="lazy">
+      </figure>
+      <figure class="gallery-card">
+        <figcaption>Kales from the Green Sphere Gardens site.</figcaption>
+        <img src="{{ url_for('static', filename='images/gallery-kales.jpg') }}" alt="A person carrying freshly harvested kales at a garden" loading="lazy">
+      </figure>
+      <figure class="gallery-card">
+        <figcaption>Permaculture beds for bulb onions.</figcaption>
+        <img src="{{ url_for('static', filename='images/gallery-permaculture.jpg') }}" alt="Prepared permaculture beds for growing bulb onions" loading="lazy">
+      </figure>
+      <figure class="gallery-card">
+        <figcaption>Green Sphere Gardens at the farm site.</figcaption>
+        <img src="{{ url_for('static', filename='images/gallery-meeting.jpg') }}" alt="A Green Sphere Gardens member in a growing field" loading="lazy">
+      </figure>
+      <figure class="gallery-card">
+        <figcaption>Green sphere onion nursery bed</figcaption>
+        <img src="{{ url_for('static', filename='images/gallery-onion-nursery.jpg') }}" alt="Young onion seedlings growing in a nursery bed" loading="lazy">
+      </figure>
+      <figure class="gallery-card">
+        <figcaption>Gobit F1 bulb onions being planted at the site.</figcaption>
+        <img src="{{ url_for('static', filename='images/gallery-gobit-f1.jpg') }}" alt="Gobit F1 bulb onions being planted at the Green Sphere Gardens site" loading="lazy">
+      </figure>
+    </div>
+  </div>
+</section>
+
 <section class="news-section" id="news" aria-labelledby="news-heading">
   <div class="section-wrap">
     <div class="section-topline">
       <div class="section-heading">
         <p class="eyebrow eyebrow-light">News & events</p>
-        <h2 id="news-heading">Stories from the ground up.</h2>
+        <h2 id="news-heading">The 2026 newsletter.</h2>
       </div>
-      <a class="text-link text-link-light" href="mailto:greensphere001@gmail.com?subject=News%20and%20events">Ask about upcoming activities <span aria-hidden="true">↗</span></a>
+      <a class="text-link text-link-light" href="{{ url_for('main.download_newsletter') }}">Download the newsletter <span aria-hidden="true">↓</span></a>
     </div>
     <div class="news-grid">
       <article class="news-card news-featured">
-        <span class="news-label">Our beginnings</span>
-        <h3>From local fruit-tree seedlings to a growing school-garden vision.</h3>
-        <p>Founded in 2022, Green Sphere Gardens is working toward learning spaces that grow food, nurture biodiversity and build environmental knowledge.</p>
-        <a href="#our-story">Discover our story <span aria-hidden="true">↗</span></a>
+        <span class="news-label">Our impact</span>
+        <h3>Connecting education with practical action.</h3>
+        <p>Our work empowers schools and communities to grow food, care for natural resources, restore the environment and explore sustainable livelihood opportunities.</p>
+        <a href="#partners">Meet our partners <span aria-hidden="true">↗</span></a>
       </article>
       <article class="news-card">
-        <span class="news-label">School communities</span>
-        <h3>22 schools reached through practical learning.</h3>
-        <p>Environmental education, regenerative gardening and hands-on agricultural training are at the heart of our school-focused work.</p>
+        <span class="news-label">Practical centre</span>
+        <h3>A living place for learning and demonstration.</h3>
+        <p>The proposed site will demonstrate regenerative agriculture, irrigation, vegetable production, tree planting, soil improvement and community training.</p>
         <a href="#impact">See our impact <span aria-hidden="true">↗</span></a>
       </article>
       <article class="news-card news-contact-card">
         <span class="news-label">Events & updates</span>
-        <h3>Want to know what’s growing next?</h3>
-        <p>Contact the team for the latest news, upcoming events and ways to take part.</p>
-        <a href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+        <h3>Learning beyond the garden.</h3>
+        <p>Climate conference, environmental day and practical agriculture activities connect learners and partners with wider environmental action.</p>
+        <a href="#contact">Ask about events <span aria-hidden="true">↗</span></a>
+      </article>
+      <article class="news-card newsletter-card">
+        <span class="news-label">Latest newsletter</span>
+        <h3>Read the complete 2026 update.</h3>
+        <p>Explore the organization, mission, objectives, partner institutions, team and planned community centre.</p>
+        <div class="newsletter-actions">
+          <a href="{{ url_for('main.download_newsletter') }}">Download PDF <span aria-hidden="true">↓</span></a>
+          <button type="button" class="share-button" data-share data-share-title="Green Sphere Gardens" data-share-text="See the latest from Green Sphere Gardens.">Share website <span aria-hidden="true">↗</span></button>
+        </div>
       </article>
     </div>
   </div>
@@ -292,7 +429,7 @@
       <div><span>01</span><strong>Annual reports</strong><span class="resource-arrow" aria-hidden="true">↗</span></div>
       <div><span>02</span><strong>Financial reports</strong><span class="resource-arrow" aria-hidden="true">↗</span></div>
       <div><span>03</span><strong>Strategic plan</strong><span class="resource-arrow" aria-hidden="true">↗</span></div>
-      <div><span>04</span><strong>Project reports & downloads</strong><span class="resource-arrow" aria-hidden="true">↗</span></div>
+      <a href="{{ url_for('main.download_newsletter') }}"><span>04</span><strong>Green Sphere Gardens newsletter</strong><span class="resource-arrow" aria-hidden="true">↓</span></a>
     </div>
   </div>
 </section>
@@ -302,12 +439,19 @@
     <div class="section-topline partner-heading-row">
       <div class="section-heading">
         <p class="eyebrow">Better, together</p>
-        <h2 id="partners-heading">A community of changemakers.</h2>
+        <h2 id="partners-heading">Our partner institutions.</h2>
       </div>
-      <p class="section-aside">We welcome collaboration with schools, communities, public institutions and people committed to a greener future.</p>
+      <p class="section-aside">St. Marvin’s School, Thogoto Model Comprehensive School and Esther and Vincent Children’s Home in Ogembo, Kisii have provided practical learning and community engagement.</p>
     </div>
-    <div class="partner-types">
-      <span>Schools</span><span>Community groups</span><span>Government institutions</span><span>Environmental partners</span><span>Donors & sponsors</span>
+    <div class="partner-types partner-school-list">
+      <span>St. Marvins School</span><span>Compass Primary</span><span>Gicharani Comprehensive School</span><span>Gikambura Comprehensive School</span><span>God Kado Primary School</span><span>Kajiado County Best Brains School</span><span>Leistern High School</span><span>Maiahia High School</span><span>Mariwa Secondary School</span><span>St. Mary’s School</span><span>Thogoto Model Comprehensive School</span><span>Woodsville School</span><span>Presbyterian University of East Africa</span>
+    </div>
+    <div class="partner-events" aria-label="Events and trainings">
+      <span>Environmental Day — Ondiri Wetlands, Kikuyu</span>
+      <span>4th Annual Conference on Climate Change — Daystar University</span>
+      <span>World Climate Summit for Africa — Kikuyu</span>
+      <span>Bamboo for Africa Training — Kikuyu</span>
+      <span>Practical Agriculture — Leistern High School</span>
     </div>
     <div class="partner-note"><span class="partner-spark" aria-hidden="true">✳</span><p>Interested in becoming a partner or sponsor? <a href="mailto:greensphere001@gmail.com?subject=Partnership%20and%20sponsorship%20enquiry">Let’s start a conversation <span aria-hidden="true">↗</span></a></p></div>
   </div>

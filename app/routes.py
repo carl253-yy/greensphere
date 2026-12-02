@@ -1,4 +1,4 @@
-from flask import Blueprint, jsonify, redirect, render_template, request, url_for
+from flask import Blueprint, jsonify, redirect, render_template, request, send_from_directory, url_for
 
 from .db import get_db
 
@@ -38,3 +38,13 @@ def delete_note(note_id):
 @bp.route("/health")
 def health():
     return jsonify(status="ok")
+
+
+@bp.route("/newsletter/download")
+def download_newsletter():
+    return send_from_directory(
+        "static/documents",
+        "Green-Sphere-Gardens-Newsletter.pdf",
+        as_attachment=True,
+        download_name="Green Sphere Gardens Newsletter.pdf",
+    )

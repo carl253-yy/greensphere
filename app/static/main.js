@@ -22,6 +22,7 @@ document.querySelectorAll("[data-carousel]").forEach((carousel) => {
   const previous = carousel.querySelector("[data-carousel-prev]");
   const next = carousel.querySelector("[data-carousel-next]");
   const toggle = carousel.querySelector("[data-carousel-toggle]");
+  const status = carousel.querySelector("[data-carousel-status]");
 
   if (slides.length < 2 || !previous || !next || !toggle) {
     return;
@@ -48,6 +49,9 @@ document.querySelectorAll("[data-carousel]").forEach((carousel) => {
         indicator.removeAttribute("aria-current");
       }
     });
+    if (status) {
+      status.textContent = `Slide ${currentIndex + 1} of ${slides.length}`;
+    }
   };
 
   const updateTimer = () => {
@@ -104,5 +108,35 @@ document.querySelectorAll("[data-email-form]").forEach((form) => {
       .join("\n");
     const mailto = new URLSearchParams({ subject, body });
     window.location.href = `mailto:${recipient}?${mailto.toString()}`;
+  });
+});
+
+document.querySelectorAll("[data-share]").forEach((button) => {
+  button.addEventListener("click", async () => {
+    const shareData = {
+      title: button.dataset.shareTitle || document.title,
+      text: button.dataset.shareText || "",
+      url: window.location.href,
+    };
+
+    if (navigator.share) {
+      try {
+        await navigator.share(shareData);
+        return;
+      } catch (error) {
+        if (error instanceof DOMException && error.name === "AbortError") {
+          return;
+        }
+      }
+    }
+
+    try {
+      await navigator.clipboard.writeText(window.location.href);
+      button.dataset.shareStatus = "Link copied";
+      button.querySelector("span").textContent = "✓";
+      button.setAttribute("aria-label", "Website link copied");
+    } catch {
+      window.prompt("Copy this website link:", window.location.href);
+    }
   });
 });
