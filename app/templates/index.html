@@ -19,54 +19,20 @@
   </div>
   <div class="hero-visual" data-carousel role="region" aria-roledescription="carousel" aria-label="Green Sphere Gardens photo slideshow">
     <div class="hero-slides">
-      <figure class="hero-slide slide-logo" data-carousel-slide role="group" aria-roledescription="slide" aria-label="1 of 11">
-        <figcaption class="slide-caption"><span>Green Sphere Gardens</span><strong>Organization logo</strong></figcaption>
-        <img src="{{ url_for('static', filename='images/green-sphere-logo.jpg') }}" alt="Green Sphere Gardens logo" fetchpriority="high">
+      <figure class="hero-slide" data-carousel-slide role="group" aria-roledescription="slide" aria-label="1 of {{ project_photos|length + 1 }}">
+        <figcaption class="slide-caption"><span>Meet our founder</span><strong>Fredrick Onyango, Founder & Director.</strong></figcaption>
+        <img src="{{ url_for('static', filename='images/founder-fredrick-onyango.jpg') }}" alt="Fredrick Onyango, Founder and Director of Green Sphere Gardens Organization" fetchpriority="high">
       </figure>
-      <figure class="hero-slide" data-carousel-slide role="group" aria-roledescription="slide" aria-label="2 of 11" hidden>
-        <figcaption class="slide-caption"><span>Fruit harvest</span><strong>Mangoes growing at Green Sphere Gardens.</strong></figcaption>
-        <img src="{{ url_for('static', filename='images/mango-harvest.jpg') }}" alt="Mangoes growing among the leaves of a fruit tree" loading="lazy">
+      {% for photo in project_photos %}
+      <figure class="hero-slide" data-carousel-slide role="group" aria-roledescription="slide" aria-label="{{ loop.index + 1 }} of {{ project_photos|length + 1 }}"{% if not loop.first %} hidden{% endif %}>
+        <figcaption class="slide-caption"><span>Project photo {{ loop.index }}</span><strong>{{ photo.caption }}</strong></figcaption>
+        <img src="{{ url_for('static', filename=photo.filename) }}" alt="{{ photo.alt }}" loading="lazy">
       </figure>
-      <figure class="hero-slide" data-carousel-slide role="group" aria-roledescription="slide" aria-label="3 of 11" hidden>
-        <figcaption class="slide-caption"><span>Tree propagation</span><strong>Fruit-tree seedlings ready to grow.</strong></figcaption>
-        <img src="{{ url_for('static', filename='images/fruit-tree-seedlings.jpg') }}" alt="Young fruit-tree seedlings growing in nursery bags" loading="lazy">
-      </figure>
-      <figure class="hero-slide" data-carousel-slide role="group" aria-roledescription="slide" aria-label="4 of 11" hidden>
-        <figcaption class="slide-caption"><span>Preparing the land</span><strong>Garden beds prepared for planting.</strong></figcaption>
-        <img src="{{ url_for('static', filename='images/garden-bed-preparation.jpg') }}" alt="Soil prepared for planting in a new garden bed" loading="lazy">
-      </figure>
-      <figure class="hero-slide" data-carousel-slide role="group" aria-roledescription="slide" aria-label="5 of 11" hidden>
-        <figcaption class="slide-caption"><span>Training & learning</span><strong>Green Sphere members in a training workshop.</strong></figcaption>
-        <img src="{{ url_for('static', filename='images/gallery-training.jpg') }}" alt="Green Sphere members taking part in a practical training workshop" loading="lazy">
-      </figure>
-      <figure class="hero-slide" data-carousel-slide role="group" aria-roledescription="slide" aria-label="6 of 11" hidden>
-        <figcaption class="slide-caption"><span>Site development</span><strong>Green Sphere Gardens gate installation.</strong></figcaption>
-        <img src="{{ url_for('static', filename='images/gallery-earthworms.jpg') }}" alt="A worker installing the gate at the Green Sphere Gardens site" loading="lazy">
-      </figure>
-      <figure class="hero-slide" data-carousel-slide role="group" aria-roledescription="slide" aria-label="7 of 11" hidden>
-        <figcaption class="slide-caption"><span>Harvesting kales</span><strong>Kales from the Green Sphere Gardens site.</strong></figcaption>
-        <img src="{{ url_for('static', filename='images/gallery-kales.jpg') }}" alt="A person carrying freshly harvested kales at a garden" loading="lazy">
-      </figure>
-      <figure class="hero-slide" data-carousel-slide role="group" aria-roledescription="slide" aria-label="8 of 11" hidden>
-        <figcaption class="slide-caption"><span>Permaculture</span><strong>Permaculture beds for bulb onions.</strong></figcaption>
-        <img src="{{ url_for('static', filename='images/gallery-permaculture.jpg') }}" alt="Prepared permaculture beds for growing bulb onions" loading="lazy">
-      </figure>
-      <figure class="hero-slide" data-carousel-slide role="group" aria-roledescription="slide" aria-label="9 of 11" hidden>
-        <figcaption class="slide-caption"><span>Growing together</span><strong>Green Sphere Gardens at the farm site.</strong></figcaption>
-        <img src="{{ url_for('static', filename='images/gallery-meeting.jpg') }}" alt="A Green Sphere Gardens member in a growing field" loading="lazy">
-      </figure>
-      <figure class="hero-slide" data-carousel-slide role="group" aria-roledescription="slide" aria-label="10 of 11" hidden>
-        <figcaption class="slide-caption"><span>Onion nursery</span><strong>Green Sphere Gardens onion nursery bed.</strong></figcaption>
-        <img src="{{ url_for('static', filename='images/gallery-onion-nursery.jpg') }}" alt="Young onion seedlings growing in a nursery bed" loading="lazy">
-      </figure>
-      <figure class="hero-slide" data-carousel-slide role="group" aria-roledescription="slide" aria-label="11 of 11" hidden>
-        <figcaption class="slide-caption"><span>Bulb onion production</span><strong>Gobit F1 bulb onions being planted at the site.</strong></figcaption>
-        <img src="{{ url_for('static', filename='images/gallery-gobit-f1.jpg') }}" alt="Gobit F1 bulb onions being planted at the Green Sphere Gardens site" loading="lazy">
-      </figure>
+      {% endfor %}
     </div>
     <div class="carousel-controls" aria-label="Slideshow controls">
       <button class="carousel-button" type="button" data-carousel-prev aria-label="Previous slide">‹</button>
-      <span class="carousel-status" data-carousel-status aria-live="polite">Slide 1 of 11</span>
+      <span class="carousel-status" data-carousel-status aria-live="polite">Slide 1 of {{ project_photos|length + 1 }}</span>
       <button class="carousel-button carousel-pause" type="button" data-carousel-toggle aria-label="Pause slideshow">Ⅱ</button>
       <button class="carousel-button" type="button" data-carousel-next aria-label="Next slide">›</button>
     </div>
@@ -325,53 +291,15 @@
         <p class="eyebrow">Photos & stories</p>
         <h2 id="gallery-heading">Green Sphere <em>Gallery.</em></h2>
       </div>
-      <p class="section-aside">Browse the organization logo and every project photo. Captions are shown above each image.</p>
+      <p class="section-aside">See photos of our garden, training and community projects.</p>
     </div>
     <div class="gallery-grid">
-      <figure class="gallery-card gallery-card-logo">
-        <figcaption>Green Sphere Gardens Organization logo</figcaption>
-        <img src="{{ url_for('static', filename='images/green-sphere-logo.jpg') }}" alt="Green Sphere Gardens logo" loading="lazy">
-      </figure>
+      {% for photo in project_photos %}
       <figure class="gallery-card">
-        <figcaption>Mangoes growing at Green Sphere Gardens.</figcaption>
-        <img src="{{ url_for('static', filename='images/mango-harvest.jpg') }}" alt="Mangoes growing among the leaves of a fruit tree" loading="lazy">
+        <figcaption>{{ photo.caption }}</figcaption>
+        <img src="{{ url_for('static', filename=photo.filename) }}" alt="{{ photo.alt }}" loading="lazy">
       </figure>
-      <figure class="gallery-card">
-        <figcaption>Fruit-tree seedlings ready to grow.</figcaption>
-        <img src="{{ url_for('static', filename='images/fruit-tree-seedlings.jpg') }}" alt="Young fruit-tree seedlings growing in nursery bags" loading="lazy">
-      </figure>
-      <figure class="gallery-card">
-        <figcaption>Garden beds prepared for planting.</figcaption>
-        <img src="{{ url_for('static', filename='images/garden-bed-preparation.jpg') }}" alt="Soil prepared for planting in a new garden bed" loading="lazy">
-      </figure>
-      <figure class="gallery-card">
-        <figcaption>Green Sphere members in a training workshop.</figcaption>
-        <img src="{{ url_for('static', filename='images/gallery-training.jpg') }}" alt="Green Sphere members taking part in a practical training workshop" loading="lazy">
-      </figure>
-      <figure class="gallery-card">
-        <figcaption>Green Sphere Gardens gate installation.</figcaption>
-        <img src="{{ url_for('static', filename='images/gallery-earthworms.jpg') }}" alt="A worker installing the gate at the Green Sphere Gardens site" loading="lazy">
-      </figure>
-      <figure class="gallery-card">
-        <figcaption>Kales from the Green Sphere Gardens site.</figcaption>
-        <img src="{{ url_for('static', filename='images/gallery-kales.jpg') }}" alt="A person carrying freshly harvested kales at a garden" loading="lazy">
-      </figure>
-      <figure class="gallery-card">
-        <figcaption>Permaculture beds for bulb onions.</figcaption>
-        <img src="{{ url_for('static', filename='images/gallery-permaculture.jpg') }}" alt="Prepared permaculture beds for growing bulb onions" loading="lazy">
-      </figure>
-      <figure class="gallery-card">
-        <figcaption>Green Sphere Gardens at the farm site.</figcaption>
-        <img src="{{ url_for('static', filename='images/gallery-meeting.jpg') }}" alt="A Green Sphere Gardens member in a growing field" loading="lazy">
-      </figure>
-      <figure class="gallery-card">
-        <figcaption>Green sphere onion nursery bed</figcaption>
-        <img src="{{ url_for('static', filename='images/gallery-onion-nursery.jpg') }}" alt="Young onion seedlings growing in a nursery bed" loading="lazy">
-      </figure>
-      <figure class="gallery-card">
-        <figcaption>Gobit F1 bulb onions being planted at the site.</figcaption>
-        <img src="{{ url_for('static', filename='images/gallery-gobit-f1.jpg') }}" alt="Gobit F1 bulb onions being planted at the Green Sphere Gardens site" loading="lazy">
-      </figure>
+      {% endfor %}
     </div>
   </div>
 </section>

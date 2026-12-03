@@ -39,6 +39,7 @@ document.querySelectorAll("[data-carousel]").forEach((carousel) => {
     currentIndex = (index + slides.length) % slides.length;
     slides.forEach((slide, slideIndex) => {
       slide.hidden = slideIndex !== currentIndex;
+      slide.setAttribute("aria-label", `${slideIndex + 1} of ${slides.length}`);
     });
     indicators.forEach((indicator, slideIndex) => {
       if (slideIndex === currentIndex) {
