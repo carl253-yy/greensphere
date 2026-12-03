@@ -102,7 +102,7 @@ document.querySelectorAll("[data-carousel]").forEach((carousel) => {
 document.querySelectorAll("[data-email-form]").forEach((form) => {
   form.addEventListener("submit", (event) => {
     event.preventDefault();
-    const recipient = "greensphere001@gmail.com";
+    const recipient = "fredangaga001@gmail.com";
     const subject = form.dataset.subject || "Website enquiry";
     const body = Array.from(new FormData(form).entries())
       .map(([key, value]) => `${key}: ${value}`)

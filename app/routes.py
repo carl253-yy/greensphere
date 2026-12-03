@@ -15,6 +15,10 @@ PROJECT_PHOTO_CAPTIONS = (
     (35, 40, "Green Sphere Gardens planning meeting."),
     (41, 47, "Onion nursery and bulb onion production."),
     (48, 57, "Earthworms added to improve soil at Eunice Farm."),
+    (58, 61, "Bulb onions transplantation."),
+    (62, 68, "First day after transplantation and training on bulb onions caring and management."),
+    (69, 70, "Blue harvest used in bulb onions, organic method that is environmental friendly."),
+    (71, 71, "Another bed in construction for more bulb onions."),
 )
 
 
