@@ -34,3 +34,11 @@ the site and enable deployments from future pushes.
 - `public/static/` – assets served by Vercel's CDN
 - `tests/` – pytest tests
 
+
+## Deploy to Netlify
+
+Netlify does not run Flask servers, so `netlify.toml` runs `python build_static.py`
+at build time to render the home page into `public/index.html`, and publishes the
+`public/` folder. The `/newsletter/download` link redirects to the PDF in
+`public/static/documents`. The `/notes` demo needs a running Flask server and
+SQLite, so it is not part of the Netlify site.

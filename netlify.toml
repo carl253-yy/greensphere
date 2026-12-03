@@ -1,0 +1,16 @@
+# Netlify does not run Flask servers, so the site is rendered to static HTML
+# at build time and served from the public/ folder.
+[build]
+  command = "pip install -r requirements.txt && python build_static.py"
+  publish = "public"
+
+# The Flask app served the newsletter from /newsletter/download.
+[[redirects]]
+  from = "/newsletter/download"
+  to = "/static/documents/Green-Sphere-Gardens-Newsletter.pdf"
+  status = 302
+
+[[headers]]
+  for = "/static/documents/Green-Sphere-Gardens-Newsletter.pdf"
+  [headers.values]
+    Content-Disposition = 'attachment; filename="Green Sphere Gardens Newsletter.pdf"'
