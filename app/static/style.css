@@ -204,8 +204,9 @@ h1, h2, h3 { font-family: var(--display); }
 .team-section { padding-block: 88px; background: var(--paper); }
 .team-section .section-heading h2 em { color: var(--leaf); font-style: normal; }
 .team-grid { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
-.team-grid article { min-height: 138px; padding: 20px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-.team-grid article > span { width: 34px; height: 34px; display: grid; place-items: center; border-radius: 50%; background: var(--sage); color: var(--leaf); font-size: 9px; font-weight: 700; }
+.team-grid article { min-height: 238px; padding: 20px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.team-grid article > img, .team-avatar-initials { width: 82px; height: 82px; margin-bottom: 14px; display: grid; place-items: center; border: 3px solid var(--sage); border-radius: 50%; object-fit: cover; background: var(--sage); }
+.team-avatar-initials { color: var(--leaf); font-size: 17px; font-weight: 700; }
 .team-grid h3 { margin: 12px 0 3px; color: var(--forest); font-size: 14px; }
 .team-grid p { margin: 0; color: var(--muted); font-size: 10px; }
 
