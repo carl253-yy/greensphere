@@ -29,6 +29,8 @@ def test_homepage_contains_organization_information(client):
     assert b'id="get-involved"' in response.data
     assert b'id="gallery"' in response.data
     assert b"Onion nursery and bulb onion production" in response.data
+    assert b"Permaculture and regenerative training" in response.data
+    assert b"At ICIPE Mbita" in response.data
     assert b"fredangaga001@gmail.com" in response.data
     assert b"https://www.linkedin.com/in/fredrick-onyango-4761283b5/" in response.data
     assert b"images/founder-fredrick-onyango.jpg" in response.data
@@ -44,15 +46,15 @@ def test_homepage_slideshow_and_gallery_include_all_captions(client):
     gallery = page.split(b'id="gallery"', 1)[1].split(b"</section>", 1)[0]
     expected_images = tuple(
         f"document-gallery/project-photo-{index:02}.jpg".encode()
-        for index in range(1, 72)
+        for index in range(1, 83)
     )
 
-    assert slideshow.count(b"data-carousel-slide") == 72
+    assert slideshow.count(b"data-carousel-slide") == 83
     assert b"founder-fredrick-onyango.jpg" in slideshow
     assert b"green-sphere-logo.jpg" not in slideshow
     for image in expected_images:
         assert image in slideshow
-    assert b'aria-label="72 of 72"' in slideshow
+    assert b'aria-label="83 of 83"' in slideshow
     assert gallery.count(b'<figure class="gallery-card">') == len(expected_images)
     assert b"green-sphere-logo.jpg" not in gallery
     assert b"founder-fredrick-onyango.jpg" not in gallery
@@ -64,7 +66,7 @@ def test_homepage_slideshow_and_gallery_include_all_captions(client):
 
 def test_document_photos_and_founder_portrait_are_served(client):
     filenames = ["founder-fredrick-onyango.jpg"]
-    filenames.extend(f"document-gallery/project-photo-{index:02}.jpg" for index in range(1, 72))
+    filenames.extend(f"document-gallery/project-photo-{index:02}.jpg" for index in range(1, 83))
 
     for filename in filenames:
         response = client.get(f"/static/images/{filename}")

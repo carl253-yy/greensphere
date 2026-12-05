@@ -19,6 +19,8 @@ PROJECT_PHOTO_CAPTIONS = (
     (62, 68, "First day after transplantation and training on bulb onions caring and management."),
     (69, 70, "Blue harvest used in bulb onions, organic method that is environmental friendly."),
     (71, 71, "Another bed in construction for more bulb onions."),
+    (72, 81, "Permaculture and regenerative training."),
+    (82, 82, "At ICIPE Mbita, demonstrating black soldier fly and push-pull mechanisms."),
 )
 
 
